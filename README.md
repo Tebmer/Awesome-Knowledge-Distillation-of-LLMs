@@ -223,6 +223,7 @@ In the era of LLMs, KD of LLMs plays the following crucial roles:
 
 |  Title  |   Venue  |   Date   | Code | Data|
 |:--------|:--------:|:--------:|:--------:|:--------:|
+| [**A Token is Worth over 1,000 Tokens: Efficient Knowledge Distillation through Low-Rank Clone**](https://arxiv.org/abs/2505.12781) | NeurIPS | 2025-05 | [Github](https://github.com/CURRENTF/LowRankClone) | - |
 | [**PromptKD: Distilling Student-Friendly Knowledge for Generative Language Models via Prompt Tuning**](https://arxiv.org/abs/2402.12842) | EMNLP Findings| 2024-02 | [Github](https://github.com/gmkim-ai/PromptKD) |  [Data](https://github.com/gmkim-ai/PromptKD/tree/main/data_utils)
 | [**Rethinking Kullback-Leibler Divergence in Knowledge Distillation for Large Language Models**](https://arxiv.org/pdf/2404.02657.pdf) | arXiv | 2024-04 | 
 | [**Direct Alignment of Draft Model for Speculative Decoding with Chat-Fine-Tuned LLMs**](https://arxiv.org/pdf/2403.00858.pdf) | arXiv | 2024-03 |
